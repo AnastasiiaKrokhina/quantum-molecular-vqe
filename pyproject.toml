@@ -1,0 +1,15 @@
+[project]
+name = "quantum-molecular-vqe"
+version = "0.1.0"
+description = "VQE for molecular electronic structure (H2, LiH) with JW/BK mappings in Qiskit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "qiskit>=1.0.0",
+  "qiskit-aer>=0.14.0",
+  "qiskit-nature>=0.7.0",
+  "pyscf>=2.3.0",
+  "numpy==1.26.4",
+  "scipy>=1.10",
+  "matplotlib>=3.7"
+]
